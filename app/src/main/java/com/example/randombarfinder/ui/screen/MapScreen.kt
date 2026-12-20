@@ -21,7 +21,7 @@ fun MapScreen(viewModel: BarsViewModel) {
             radiusMeters = 30000.0
         )
     }
-
+    
     Box(modifier = Modifier.fillMaxSize()) {
         when (state) {
             is BarsUiState.Idle -> {
